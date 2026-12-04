@@ -1,0 +1,5 @@
+# this is my practice repository.
+<br>
+MY NAME IS ADITYA
+FIRST SEMSESTER BCA STUDENT
+I AM LEARNING IN FROM LPU
