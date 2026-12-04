@@ -1,8 +1,17 @@
-// A simple beginner-friendly JavaScript example
-const name = "Aditya";
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
-function greet(person) {
-	return `Hello, ${person}!`;
-}
+menuToggle?.addEventListener("click", () => {
+	const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+	menuToggle.setAttribute("aria-expanded", String(!isOpen));
+	navLinks?.classList.toggle("open", !isOpen);
+});
 
-console.log(greet(name));
+navLinks?.querySelectorAll("a").forEach((link) => {
+	link.addEventListener("click", () => {
+		menuToggle?.setAttribute("aria-expanded", "false");
+		navLinks.classList.remove("open");
+	});
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
