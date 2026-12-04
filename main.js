@@ -1,5 +1,5 @@
 // A simple beginner-friendly JavaScript example
-const name = "Alex";
+const name = "Aditya";
 
 function greet(person) {
 	return `Hello, ${person}!`;
